@@ -22,13 +22,8 @@
       "permanent": true
     },
     {
-      "source": "/1stYearQuiz",
-      "destination": "https://chat.whatsapp.com/CijqdrjvyegIgiUugXn05Z",
-      "permanent": true
-    },
-    {
-      "source": "/2ndYearQuiz",
-      "destination": "https://chat.whatsapp.com/CijqdrjvyegIgiUugXn05Z",
+      "source": "/CommunityLink",
+      "destination": "https://chat.whatsapp.com/BdnHJ3UWRDBGmOciNwfOz9",
       "permanent": true
     }
   ]
