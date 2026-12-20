@@ -2,8 +2,8 @@
 {
   "redirects": [
     {
-      "source": "/OrientationForm",
-      "destination": "./inco.html",
+      "source": "/CodeWarsForm",
+      "destination": "https://forms.gle/KVFTM88QN7xuLR1N6",
       "permanent": true
     },
     {
