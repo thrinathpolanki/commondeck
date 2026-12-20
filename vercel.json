@@ -2,7 +2,7 @@
 {
   "redirects": [
     {
-      "source": "/CodeWarsForm",
+      "source": "/CrewWarsForm",
       "destination": "https://forms.gle/KVFTM88QN7xuLR1N6",
       "permanent": true
     },
